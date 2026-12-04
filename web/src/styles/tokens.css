@@ -1,0 +1,14 @@
+/* Minimal: generous whitespace, moderately rounded corners, subtle depth.
+   Defines the language half of the token contract (radius, fonts, shadows);
+   the colours come from a palette, and nothing else is defined here. */
+:root {
+  --radius: 0.625rem;
+
+  --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-heading: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --elevation-low: 0 1px 2px 0 oklch(0 0 0 / 0.05);
+  --elevation-mid: 0 4px 12px -2px oklch(0 0 0 / 0.08);
+  --elevation-high: 0 16px 40px -8px oklch(0 0 0 / 0.16);
+}
